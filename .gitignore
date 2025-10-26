@@ -1,0 +1,47 @@
+# Python Virtual Environments
+.venv/
+.venv1/
+.venv2/
+venv/
+ENV/
+env/
+
+# IDE Configuration
+.idea/
+*.iml
+.vscode/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cython & C++ Build Artifacts
+build/
+dist/
+*.egg-info/
+*.so
+*.dll
+*.dylib
+*.obj
+*.o
+*.lib
+*.a
+*.exp
+*.manifest
+
+# Cython Generated Files
+ntt_core/ntt_bridge.cpp
+ntt_core/ntt_bridge.*.html
+
+# Distribution Formats
+*.tar.gz
+*.zip
+*.whl
+
+# Logs and temporary files
+*.log
+*.swp
+*~
+.DS_Store
